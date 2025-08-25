@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Heylan David Restrepo Hernández — Desarrollador de Software</title>
+  <meta name="description" content="Desarrollador de software en formación. Transformo ideas en soluciones digitales. Desarrollo web, bases de datos y proyectos como QuickSecure." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background FX -->
+  <div class="bg fx-grid"></div>
+  <div class="bg fx-glow"></div>
+  <div class="bg fx-orbits"></div>
+
+  <header class="site-header container">
+    <a class="brand" href="#home" aria-label="Ir al inicio">
+      <span class="brand__dot"></span>
+      <span class="brand__name">Heylan<span class="thin">.dev</span></span>
+    </a>
+    <nav class="nav">
+      <a href="#about" class="nav__link">Sobre mí</a>
+      <a href="#skills" class="nav__link">Habilidades</a>
+      <a href="#projects" class="nav__link">Proyectos</a>
+      <a href="#contact" class="nav__link btn btn--ghost">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero__content">
+        <p class="kicker">Marca Personal</p>
+        <h1 class="hero__title">
+          Heylan David Restrepo Hernández
+          <span class="hero__gradient">Desarrollador de Software en formación</span>
+        </h1>
+        <p class="hero__subtitle">“Transformo ideas en soluciones digitales”. Desarrollo web hoy; visión clara hacia ciberseguridad y videojuegos.</p>
+
+        <div class="hero__cta">
+          <a href="#contact" class="btn btn--primary">Contrátame</a>
+          <a href="https://github.com/Heylan-Restrepo" target="_blank" rel="noopener" class="btn btn--secondary">Ver GitHub</a>
+        </div>
+
+        <ul class="hero__badges">
+          <li class="badge">Responsable</li>
+          <li class="badge">Creativo</li>
+          <li class="badge">Aprendizaje rápido</li>
+          <li class="badge">Inglés intermedio/avanzado</li>
+        </ul>
+      </div>
+
+      <div class="hero__media">
+        <!-- TU FOTO DE PERFIL AQUÍ -->
+        <!-- Reemplaza el src por la ruta de tu icono/foto cuadrada (p. ej. assets/heylan-avatar.png) -->
+        <div class="avatar-wrap">
+          <img src="perfil_heylan.jpg" alt="Foto de perfil de Heylan David Restrepo Hernández" class="avatar" />
+          <span class="avatar__ring"></span>
+        </div>
+        <div class="hero__card glass">
+          <p class="mono">"Creo tecnología que mejora la vida de las personas."</p>
+          <div class="stats">
+            <div class="stat"><span class="stat__num">+2</span><span class="stat__label">Proyectos</span></div>
+            <div class="stat"><span class="stat__num">Web</span><span class="stat__label">Enfoque</span></div>
+            <div class="stat"><span class="stat__num">EN</span><span class="stat__label">Bilingüe</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="about" class="about container">
+      <div class="section-head">
+        <h2 class="section-title">Sobre mí</h2>
+        <p class="section-subtitle">Desarrollador de software en formación con enfoque en desarrollo web, visión en ciberseguridad y videojuegos.</p>
+      </div>
+      <div class="about__grid">
+        <div class="about__item card">
+          <h3 class="card__title">Perfil</h3>
+          <p>Soy un desarrollador en formación, apasionado por crear soluciones digitales que aporten valor a las personas y comunidades. Me adapto rápido a nuevos lenguajes y entornos.</p>
+        </div>
+        <div class="about__item card">
+          <h3 class="card__title">Diferenciales</h3>
+          <ul class="list">
+            <li>Compromiso y responsabilidad.</li>
+            <li>Creatividad orientada a resolver problemas reales.</li>
+            <li>Aprendizaje veloz y adaptable.</li>
+            <li>Dominio de inglés para documentación y equipos internacionales.</li>
+            <li>Interés en ciberseguridad (hacking ético) y desarrollo de videojuegos.</li>
+          </ul>
+        </div>
+        <div class="about__item card">
+          <h3 class="card__title">Visión</h3>
+          <p class="quote">“Mi propósito es crear tecnología que mejore la vida de las personas, aportando seguridad digital, entretenimiento y nuevas formas de comunicación.”</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="skills" class="skills container">
+      <div class="section-head">
+        <h2 class="section-title">Habilidades</h2>
+        <p class="section-subtitle">Tecnologías que uso para construir experiencias funcionales y atractivas.</p>
+      </div>
+
+      <div class="pillbar">
+        <span class="pill">Python</span>
+        <span class="pill">HTML</span>
+        <span class="pill">CSS</span>
+        <span class="pill">Bases de datos (modelado y optimización)</span>
+        <span class="pill">Desarrollo Web</span>
+        <span class="pill">Español / Inglés</span>
+      </div>
+
+      <div class="skill-cards">
+        <article class="skill card card--glow">
+          <h3 class="card__title">Frontend</h3>
+          <p>HTML y CSS modernos, accesibles y optimizados. Interacciones sutiles y microanimaciones para mejorar UX.</p>
+        </article>
+        <article class="skill card card--glow">
+          <h3 class="card__title">Lógica & Backend</h3>
+          <p>Python para scripts, lógica y prototipos. Buenas prácticas y estructura clara.</p>
+        </article>
+        <article class="skill card card--glow">
+          <h3 class="card__title">Datos</h3>
+          <p>Modelado, gestión y optimización básica de datos. Atención a consistencia e integridad.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="projects" class="projects container">
+      <div class="section-head">
+        <h2 class="section-title">Proyectos</h2>
+        <p class="section-subtitle">Algunos trabajos que reflejan mi enfoque y valores.</p>
+      </div>
+
+      <div class="cards">
+        <article class="project card card--hover">
+          <div class="card__top">
+            <h3 class="card__title">Plataforma de Votación Estudiantil</h3>
+            <span class="tag">Web App</span>
+          </div>
+          <p>Sistema para elección de personero y contralor estudiantil, favoreciendo transparencia y participación democrática.</p>
+          <div class="meta">
+            <span class="meta__item">HTML</span>
+            <span class="meta__item">CSS</span>
+            <span class="meta__item">Python</span>
+          </div>
+          <a class="btn btn--ghost" href="#contact">Solicitar demo</a>
+        </article>
+
+        <article class="project card card--hover">
+          <div class="card__top">
+            <h3 class="card__title">QuickSecure (en desarrollo)</h3>
+            <span class="tag tag--pulse">Innovación</span>
+          </div>
+          <p>App para comunicación con entidades de emergencia: chat en tiempo real y geolocalización como alternativa a llamadas tradicionales.</p>
+          <div class="meta">
+            <span class="meta__item">Web</span>
+            <span class="meta__item">Geo</span>
+            <span class="meta__item">Tiempo real</span>
+          </div>
+          <a class="btn btn--ghost" href="#contact">Colabora</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CTA GRANDE -->
+    <section class="cta container">
+      <div class="cta__wrap">
+        <h2 class="cta__title">¿Listo para llevar tu idea al mundo digital?</h2>
+        <p class="cta__subtitle">Hablemos y construyamos algo increíble.</p>
+        <div class="cta__actions">
+          <a href="#contact" class="btn btn--primary btn--xl">Contrátame</a>
+          <a href="https://github.com/Heylan-Restrepo" target="_blank" rel="noopener" class="btn btn--secondary btn--xl">Mi GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contact" class="contact container">
+      <div class="section-head">
+        <h2 class="section-title">Contacto</h2>
+        <p class="section-subtitle">Estoy disponible para colaborar en tu próximo proyecto.</p>
+      </div>
+
+      <div class="contact__grid">
+        <div class="contact__card card">
+          <h3 class="card__title">Hablemos</h3>
+          <ul class="contact__list">
+            <li><strong>GitHub:</strong> <a href="https://github.com/Heylan-Restrepo" target="_blank" rel="noopener">@Heylan-Restrepo</a></li>
+            <li><strong>Correo:</strong> <a href="mailto:hdrestrepo@iegabo.edu.co">hdrestrepo@iegabo.edu.co</a></li>
+            <li><strong>Instagram:</strong> <a href="https://instagram.com/restrepo_263" target="_blank" rel="noopener">@restrepo_263</a></li>
+            <li><strong>Celular:</strong> <a href="tel:+573187749937">(+57) 318 774 9937</a></li>
+          </ul>
+        </div>
+
+        <form id="contactForm" class="contact__form card" action="#" method="post" onsubmit="return false;">
+          <h3 class="card__title">Cuéntame tu idea</h3>
+          <div class="field">
+            <label for="name">Nombre</label>
+            <input id="name" type="text" placeholder="Tu nombre" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="tu@email.com" required />
+          </div>
+          <div class="field">
+            <label for="msg">Mensaje</label>
+            <textarea id="msg" rows="4" placeholder="¿Qué quieres construir?" required></textarea>
+          </div>
+          <button class="btn btn--primary" type="submit">Enviar</button>
+          <!-- ✅ Mensaje de confirmación -->
+            <p id="formMessage" class="form-message mono"></p>
+            <p class="form-note mono">Formulario demostrativo (front-end).</p>
+            
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p class="mono">© <span id="year"></span> Heylan David Restrepo Hernández — “Transformo ideas en soluciones digitales”.</p>
+  </footer>
+  
+  <script src="script.js"></script>
+</body>
+</html>
